@@ -1,8 +1,8 @@
 class Ignite < Formula
   desc "Build, launch, and maintain any crypto application with Ignite CLI"
   homepage "https://docs.ignite.com/"
-  url "https://github.com/ignite/cli/archive/refs/tags/v29.6.0.tar.gz"
-  sha256 "aa84aefcd349d32bf30e12f2a1c4e9caa83f0c9066e9899439ba5e0080d9be38"
+  url "https://github.com/ignite/cli/archive/refs/tags/v29.6.1.tar.gz"
+  sha256 "38b4add38013942fc138292ae33cb3e354e6a1f8230b19f04d726a3c8a21dc05"
   license "Apache-2.0"
   head "https://github.com/ignite/cli.git", branch: "main"
 
