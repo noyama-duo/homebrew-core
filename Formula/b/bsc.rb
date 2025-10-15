@@ -6,8 +6,8 @@ class Bsc < Formula
 
   stable do
     url "https://github.com/B-Lang-org/bsc.git",
-        tag:      "2025.01.1",
-        revision: "65e3a87a17f6b9cf38cbb7b6ad7a4473f025c098"
+        tag:      "2025.07",
+        revision: "282e82e95da4b8cdedc3af3431a45cc1c630c291"
 
     # Backport support for TCL 9
     patch do
