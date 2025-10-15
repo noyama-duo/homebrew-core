@@ -15,7 +15,7 @@ class Pyqt < Formula
   end
 
   depends_on "pyqt-builder" => :build
-  depends_on "python@3.13"
+  depends_on "python@3.14"
   depends_on "qt3d"
   depends_on "qtbase"
   depends_on "qtcharts"
@@ -76,7 +76,7 @@ class Pyqt < Formula
   end
 
   def python3
-    "python3.13"
+    "python3.14"
   end
 
   def install
