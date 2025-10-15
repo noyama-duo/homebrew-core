@@ -38,13 +38,13 @@ class OpenBabel < Formula
   depends_on "cairo"
   depends_on "eigen"
   depends_on "inchi"
-  depends_on "python@3.13"
+  depends_on "python@3.14"
 
   uses_from_macos "libxml2"
   uses_from_macos "zlib"
 
   def python3
-    "python3.13"
+    "python3.14"
   end
 
   conflicts_with "surelog", because: "both install `roundtrip` binaries"
@@ -57,6 +57,7 @@ class OpenBabel < Formula
       -DPYTHON_BINDINGS=ON
       -DPYTHON_EXECUTABLE=#{which(python3)}
       -DPYTHON_INSTDIR=#{prefix/Language::Python.site_packages(python3)}
+      -DTIME_WITH_SYS_TIME=ON
     ]
 
     # Workaround to build with CMake 4
